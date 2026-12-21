@@ -34,3 +34,6 @@ desktop.ini
 .env*
 *.pem
 *.key
+
+# 按章节整理的课程课件
+!/lectures/*.pdf
