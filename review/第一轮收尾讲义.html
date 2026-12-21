@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>软件工程 · 第一轮收尾讲义</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#17344a;font:16px/1.75 "Microsoft YaHei",sans-serif}main,nav{max-width:960px;margin:auto}main{padding:20px 16px 70px}header{padding:12px 6px 18px}h1,h2,h3,p{margin:0 0 .65em}h1{font-size:clamp(25px,5vw,36px);letter-spacing:1px}h2{font-size:23px;line-height:1.4}h3{margin-top:1.15em;font-size:18px}strong,b,h3,a,.num{color:#006962}small,footer{font-size:14px;color:#476577}.num{font-size:13px;letter-spacing:2px;font-weight:bold}nav{display:flex;gap:10px 22px;flex-wrap:wrap}nav a{text-decoration:none;border-bottom:1px solid #699899}section{background:white;padding:clamp(14px,4vw,32px);margin:16px 0;border:1px solid #d7e1e6;border-radius:14px}footer{margin-top:18px;padding-top:10px;border-top:1px solid #e5ecee}.hint{background:#e9f6f3;padding:12px 15px;border-left:4px solid #12847a;margin:15px 0}.wrap{overflow:auto;margin:12px 0}svg{width:100%;height:auto;display:block;min-width:610px}svg text{font:16px "Microsoft YaHei",sans-serif;fill:#17344a;text-anchor:middle}svg rect,svg ellipse{stroke:#32617a;stroke-width:1.8;fill:#f2f8fb}svg ellipse{fill:#e7f7f1;stroke:#00786a}svg path{fill:none;stroke:#527184;stroke-width:2}marker path{stroke:none;fill:#527184}table{border-collapse:collapse;width:100%;margin:10px 0;font-size:15px}th,td{padding:8px 11px;text-align:left;border-bottom:1px solid #dee7eb}th{background:#edf3f6}tr:last-child td{border-bottom:0}#times{text-align:center;white-space:nowrap}#times td,#times th{text-align:center}.c{background:#fff0e7;color:#973600;font-weight:bold}.controls{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}button{font:inherit;color:white;border:none;border-radius:7px;background:#096d67;padding:5px 12px;cursor:pointer}button:hover{background:#164968}input{accent-color:#00756e;vertical-align:middle;max-width:40vw}code{font:15px Consolas,monospace;background:#eef3f6;padding:3px 5px}output{color:#a2400b;font-weight:bold}ul,ol{padding-left:1.4em;margin:8px 0}li{margin-bottom:6px}.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.two>div{min-width:0}summary{cursor:pointer;color:#006962;font-weight:700}details{margin:10px 0} @media(max-width:660px){.two{display:block}th,td{padding:6px;font-size:14px}body{font-size:15px}h2{font-size:20px}}@media print{main,section{padding:0;margin:0;border:0}nav,.controls{display:none}section{break-before:page}section:first-of-type{break-before:auto}body{font-size:11pt;background:white}.wrap{overflow:visible}svg{min-width:0}h3,table,svg{break-inside:avoid}h3{break-after:avoid}*{print-color-adjust:exact}}
+</style>
+<main>
+<header><div class="num">软件工程与实践　/　12 月 17 日</div>
+<h1>第一轮收尾讲义</h1><p>先跟着例子走一遍。图中的点餐系统和工期数据是教学示例，页码指向课程讲义。窄屏可左右滑动查看整张图。</p>
+<nav><a href="#maps">两种结构化图</a><a href="#net">网络与甘特图</a><a href="#manage">项目管理</a><a href="#process">过程与实现</a><a href="#test">测试与模型</a></nav></header>
+<section id="maps"><div class="num">01　/　同一笔订单的两种画法</div><h2>数据流图看数据，模块层次图看调用</h2>
+<p>顾客提交商品编号和数量。系统查价格、算总额、保存订单并把订单回执交给顾客。这里先画提交成功的情形。</p>
+<h3>① 需求分析阶段 · 数据流图（DFD）</h3>
+<div class="wrap"><svg viewBox="0 0 800 286" role="img" aria-label="顾客提交点单信息，读取商品单价，算出计价明细，生成订单并保存，返回订单回执">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z"/></marker></defs>
+<rect x="12" y="118" width="98" height="58"/><text x="61" y="153">顾客</text>
+<ellipse cx="325" cy="147" rx="94" ry="37"/><text x="325" y="153">1　计算金额</text>
+<ellipse cx="649" cy="147" rx="94" ry="37"/><text x="649" y="153">2　生成订单</text>
+<path d="M252 8H398M252 49H398M576 8H722M576 49H722"/><text x="325" y="35">D1　商品库</text><text x="649" y="35">D2　订单库</text>
+<g marker-end="url(#a)"><path d="M110 147H230"/><path d="M325 49V109"/><path d="M419 147H554"/><path d="M649 110V50"/><path d="M649 184V244H61V177"/></g>
+<text x="170" y="133">点单信息</text><text x="380" y="85">商品单价</text><text x="486" y="133">计价明细</text><text x="705" y="85">订单记录</text><text x="354" y="232">订单回执</text></svg></div>
+<p><b>矩形</b>表示外部实体，<b>椭圆</b>表示加工，<b>双横线</b>表示数据存储，<b>有向箭头</b>表示数据流。加工写动宾短语，箭头写数据名称。存储流向加工表示读，加工流向存储表示写。</p>
+<p>顶层可以把系统画成一个加工，仅保留顾客输入的点单信息和系统输出的订单回执。向下分解时，跨越同一边界的输入、输出应保持一致，这叫<b>父子图平衡</b>。顾客访问订单库要经过加工。</p>
+<h3>② 体系结构设计阶段 · 模块层次图</h3>
+<div class="wrap"><svg viewBox="0 0 800 246" role="img" aria-label="下单主控调用接收点单、计算金额和生成订单。计算金额调用读取单价，生成订单调用保存订单和生成回执">
+<path d="M400 56V77H108V103M400 77H346V103M400 77H632V103M346 149V194M632 149V172H547V194M632 172H717V194"/>
+<rect x="315" y="10" width="170" height="46"/><text x="400" y="39">下单主控</text>
+<rect x="28" y="103" width="160" height="46"/><text x="108" y="132">接收点单</text>
+<rect x="266" y="103" width="160" height="46"/><text x="346" y="132">计算金额</text>
+<rect x="552" y="103" width="160" height="46"/><text x="632" y="132">生成订单</text>
+<rect x="266" y="194" width="160" height="46"/><text x="346" y="223">读取单价</text>
+<rect x="474" y="194" width="146" height="46"/><text x="547" y="223">保存订单</text>
+<rect x="644" y="194" width="146" height="46"/><text x="717" y="223">生成回执</text></svg></div>
+<p>上层模块调用下层模块。下单主控直接调用三个模块，扇出为 3。同层方框从左到右的排列本身不规定执行顺序。</p>
+<div class="hint">从分析到设计，先找输入、核心加工和输出，再分配给主控和子模块。商品库在数据流图里是存储，对应的读取操作在设计中可由“读取单价”模块承担。</div>
+<footer>03.1《软件需求工程基础》第 30–33 页　·　04.1《软件设计基础》第 34–36 页</footer></section>
+<section id="net"><div class="num">02　/　跟着数字走一遍</div><h2>两个汇合点的任务网络</h2>
+<p>A 需求分析，B 前端，C 后端，D 联调，E 后端性能测试，F 验收。联调需要前后端都完成，性能测试只需等待后端。各任务结束后可立即开始后继任务，假设人员充足，项目从时刻 0 开始。</p>
+<div class="controls"><label>B 前端　<input id="b" type="range" min="1" max="8" value="4"> <output id="bv"></output></label><label>E 性能测试　<input id="e" type="range" min="1" max="7" value="4"> <output id="ev"></output></label><button id="both">看双关键路径</button><button id="reset">恢复原例</button></div>
+<div class="wrap"><svg id="graph" viewBox="0 0 800 198" role="img" aria-label="任务网络图，橙色标出关键路径"></svg></div>
+<div class="hint" id="answer" aria-live="polite"></div>
+<h3>同一项目的甘特图</h3><p>每一格代表一天。橙色表示关键活动，蓝色表示有总时差的活动，条形从最早开始时间画起。</p>
+<div class="wrap"><svg id="gantt" viewBox="0 0 800 235" role="img" aria-label="各项任务按最早开始时间排列的甘特图"></svg></div>
+<h3>正推、逆推、求总时差</h3>
+<ol><li>正推求最早时间。最早开始 ES 取各前置任务最早完成 EF 的<b>最大值</b>。EF = ES + 工期。</li><li>逆推求最迟时间。终点最迟完成 LF 取项目最早完工时间。其余 LF 取各后继任务最迟开始 LS 的<b>最小值</b>。LS = LF − 工期。</li><li>总时差 TF = LS − ES = LF − EF。在这道题的工期约束下，TF 为 0 的活动是关键活动。</li></ol>
+<div class="wrap"><table id="times"><thead><tr><th>任务</th><th>前置</th><th>天数</th><th>ES</th><th>EF</th><th>LS</th><th>LF</th><th>总时差</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="explain"></p><p>点击“看双关键路径”，只把前端工期增加 1 天。两条完整路径同时决定项目工期，此时单独缩短其中一条的独有任务，另一条仍会限制完工时间。</p>
+<footer>08《软件项目管理》第 49–52 页　·　正逆推和总时差为配套拓展示例</footer></section><section id="manage"><div class="num">03　/　项目管理</div><h2>从估算到交付，每一步留下什么</h2>
+<h3>历史数据怎样用于估算</h3>
+<p>经验回归模型从历史项目中估计常数，常见形式为 <b>E = A + B × S<sup>C</sup></b>。S 是题目指定的规模，E 是工作量，单位为人月。看公式要求代入千行代码还是功能点。</p>
+<p>课件给出的小型项目功能点模型为 E = −12.88 + 0.405 × FP。若 FP = 100，估计工作量为 27.62 人月。系数有适用范围，不能把不同模型的参数混用。</p>
+<h3>计划、分工和跟踪</h3>
+<p>项目启动时先做初步计划，需求分析完成后细化。分解活动 → 明确依赖 → 估计工期 → 找关键路径 → 排进度和资源 → 明确责任。里程碑标记重要时点，如“需求评审通过”，交付物则是届时要提交的成果，如获批的需求规格说明书。</p>
+<div class="wrap"><table><thead><tr><th>活动</th><th>执行</th><th>负责</th><th>评审</th><th>批准</th></tr></thead><tbody><tr><td>需求分析</td><td>需求小组</td><td>需求组长</td><td>用户代表、设计组、测试组等</td><td>项目负责人、用户方负责人</td></tr></tbody></table></div>
+<p>活动—角色矩阵安排职责，再用角色—人员矩阵明确谁担任组长、谁代表用户。跟踪时定期收集实际进度、问题与风险，对照计划找偏差，分析原因、采取措施并持续检查。</p>
+<h3>版本、配置项与基线</h3>
+<p>进入管理范围的工作产品叫<b>配置项</b>。需求说明书是一个配置项，v1.2 是它某一时点的<b>版本</b>。经正式评审批准并作为后续依据的版本或版本集合形成<b>基线</b>。一次提交可以形成新版本，成为基线还需正式批准。</p>
+<p>假设已经批准的订单需求新增“预约配送”。先提交变更申请，沿追踪关系检查设计、代码和用例，评估成本与工期，审批后实施并验证，更新相关文档、版本和基线，记录状态并审计一致性。</p>
+<p><b>Git 基本流转</b>　工作区 → <code>add</code> → 暂存区 → <code>commit</code> → 本地仓库 → <code>push</code> → 远程仓库。<code>clone</code> 克隆仓库，<code>pull</code> 获取并整合远端改动。分支隔离并行工作，合并后解决冲突并测试。</p>
+<h3>风险、质量和人员</h3>
+<p>课件以是否提前制定预案、是否主动防范来区分风险管理模式。以关键成员离职为例，出事后才处理属于事后应对。先选好接替人属于预先制定补救方案，同时提前交叉培训可减少影响。进一步消除导致离职的主要因素，属于从根源处理。</p>
+<p>质量保证组独立于开发组，审核文档、检查过程、结合代码测试结果，形成质量报告，向项目组与管理层反馈并推动改进。</p>
+<table><tr><th>团队模式</th><th>读题线索</th></tr><tr><td>主治医生</td><td>一人主导核心算法，其他人协助，易依赖核心成员</td></tr><tr><td>交响乐团</td><td>严密分工，适合稳定、高可靠的大型项目</td></tr><tr><td>爵士乐</td><td>小团队灵活探索，适合创新原型</td></tr><tr><td>功能团队</td><td>围绕功能平等协作，完成后可重组</td></tr><tr><td>官僚</td><td>层级明确，跨组织协作成本较高</td></tr><tr><td>社区</td><td>分散、自愿贡献，需要协调参与和质量</td></tr></table>
+<footer>08 第 36–37、44–55、59–66、72–82、84–88 页　·　05《软件实现》第 38–44 页</footer></section>
+<section id="process"><div class="num">04　/　概述、过程与实现</div><h2>用一次小版本发布串起敏捷开发</h2>
+<p>团队要交付“预约配送”。设计预约时段算法、权衡不同解决方案体现<b>软件创作</b>。按分工、工程规范和质量要求把需求转为可交付的软件体现<b>软件生产</b>。同一项目同时具有两方面特征。</p>
+<h3>四种过程模型如何选择</h3>
+<table><tr><th>模型</th><th>适用条件与收益</th><th>代价或局限</th></tr><tr><td>瀑布</td><td>需求稳定，阶段和交付物明确</td><td>可运行成果出现较晚，后期返工代价高</td></tr><tr><td>增量</td><td>先上线下单，再加预约，尽早交付部分功能</td><td>要合理拆分功能并提前考虑集成</td></tr><tr><td>迭代</td><td>同一预约功能多轮完善，及早获取反馈</td><td>要管理版本、反馈和反复修改的成本</td></tr><tr><td>原型</td><td>需求不清，先做可体验的预约界面澄清需求</td><td>用户可能误以为即将交付，原型质量也未必适合生产</td></tr></table>
+<p>增量与迭代可以同时出现。一轮增加预约功能，下一轮根据评价改进预约体验。</p>
+<h3>敏捷 12 条原则，用四组记忆</h3>
+<ul><li><b>交付</b>　尽早持续交付价值、欢迎后期需求变化、频繁交付可运行软件。</li><li><b>协作</b>　业务和开发每天合作、信任并支持积极主动的成员、重视面对面沟通。</li><li><b>质量</b>　以可运行软件衡量进度、保持可持续节奏、持续关注技术和设计质量。</li><li><b>改进</b>　追求简单、自组织团队、定期反思并调整。</li></ul>
+<h3>XP 的 12 项实践</h3>
+<table><tr><th>协作与交付</th><th>开发与设计</th><th>团队与节奏</th></tr><tr><td>计划游戏<br>隐喻<br>小型发布<br>现场用户</td><td>简单设计<br>测试先行<br>重构<br>持续集成</td><td>结对编程<br>代码集体拥有<br>每周工作 40 小时<br>编码标准</td></tr></table>
+<p>隐喻让用户和团队用熟悉的业务说法理解系统，如把可预约时段看作有固定座位的班车。TDD 先写一个会失败的测试，再写刚好让它通过的代码，最后重构并复测。Scrum 从产品待办列表选择本轮工作，形成冲刺待办列表，在冲刺中交付可用增量，评审成果、回顾协作。</p>
+<h3>落实到代码</h3>
+<p>界面设计对应输入框、按钮及事件处理方法。数据设计对应订单表、字段、主键约束和增删改查。重用现有日期处理库前先核对适用条件、接口、许可和测试。代码优化前后用相同输入核对功能与输出，再比较性能。</p>
+<footer>《软件工程与实践》提纲第 2、3、7 页　·　02.2 第 47–62 页　·　05 第 4–6、53–60 页</footer></section>
+<section id="test"><div class="num">05　/　需求、设计和测试的联系</div><h2>从“已付款订单才能发货”推到测试用例</h2>
+<p>用例说明谁发起发货、前置条件和结果。结构模型提取订单、订单明细等类。行为模型用顺序图表示各对象传递的消息，用状态图表达同一订单随事件发生的变化。</p>
+<h3>把设计落实到不同模型</h3>
+<table><tr><th>视角</th><th>订单例子</th></tr><tr><td>分析类与设计类</td><td>分析时识别订单和发货规则。设计时细化属性类型、可见性、操作参数和返回类型。</td></tr><tr><td>类图与对象图</td><td>类图描述订单可以有什么属性。对象图用带下划线的 <u>o17:订单</u> 表示某一时刻的实例，写入状态＝已付款，并用实线连接相关实例。</td></tr><tr><td>顺序图与类图</td><td>界面向订单服务发送“申请发货(订单号)”，接收该调用的订单服务应提供相应操作。多种结果用 alt，单个可选分支用 opt，重复处理明细用 loop。</td></tr><tr><td>部署类型与实例</td><td>“应用服务器”是节点类型，<u>server01:应用服务器</u> 是一个具体节点。把实际部署的工件画进节点，通信路径连接节点。</td></tr></table>
+<h3>黑盒补充 · 状态转换测试</h3><p>同一操作在不同状态下可能得到不同结果。下表约定重复发货要拒绝，并保留原状态。</p>
+<table><tr><th>初始状态</th><th>输入与步骤</th><th>预期结果</th></tr><tr><td>待付款</td><td>对该订单申请发货</td><td>拒绝，保持待付款</td></tr><tr><td>已付款</td><td>对该订单申请发货</td><td>发货成功，转为已发货</td></tr><tr><td>已发货</td><td>再次申请发货</td><td>拒绝重复发货，保持已发货</td></tr></table>
+<h3>从集成到验收</h3>
+<p>自顶向下可沿一条调用链先深入，也可优先集成同一层。下层缺失用桩模块模拟被调用者。自底向上先组装底层模块，上层缺失时用驱动模块模拟调用者。实际项目可以混用。</p>
+<table><tr><th>系统测试</th><th>具体观察</th></tr><tr><td>功能</td><td>已付款订单能否正常发货</td></tr><tr><td>性能</td><td>规定负载下，响应时间和吞吐量是否达标</td></tr><tr><td>压力</td><td>负载远超正常水平、资源紧张时能否稳定处理</td></tr><tr><td>恢复</td><td>故障恢复后，已提交的发货记录能否保留</td></tr><tr><td>安全性</td><td>无权限的用户能否被正确拒绝</td></tr></table>
+<p>验收以用户为主，可依据合同及验收准则选取系统测试子集，用实际业务数据验证是否可接受。α 测试通常在开发方可控环境中开展，β 测试由用户在实际使用环境中开展。</p>
+<footer>03.3、04.2、04.3 的模型应用示例　·　06《软件测试》第 62、113–123 页及集成测试部分</footer>
+</section></main><script>
+const $=id=>document.getElementById(id),names='ABCDEF'.split(''),pre=[[],[0],[0],[1,2],[2],[3,4]],cx=[75,280,280,520,520,725],cy=[100,48,152,48,152,100];
+const label=(x,y,text)=>'<text x="'+x+'" y="'+y+'">'+text+'</text>';
+function render(){
+ const w=[2,+$('b').value,3,2,+$('e').value,1],es=[],ef=[],ls=[],lf=[],tf=[];
+ $('bv').value=w[1]+' 天';$('ev').value=w[4]+' 天';
+ for(let i=0;i<6;i++){es[i]=Math.max(0,...pre[i].map(j=>ef[j]));ef[i]=es[i]+w[i]}
+ for(let i=5;i>=0;i--){lf[i]=Math.min(ef[5],...names.flatMap((n,j)=>pre[j].includes(i)?[ls[j]]:[]));ls[i]=lf[i]-w[i];tf[i]=ls[i]-es[i]}
+ const paths=['ABDF','ACDF','ACEF'].map(p=>[p,[...p].reduce((s,n)=>s+w[names.indexOf(n)],0)]);
+ const crit=paths.filter(p=>p[1]===ef[5]).map(p=>p[0]).join('、');
+ let g='<defs>'+['#67899c','#b94913'].map((color,j)=>'<marker id="arrow'+j+'" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" style="fill:'+color+';stroke:none"/></marker>').join('')+'</defs>';
+ pre.forEach((p,i)=>p.forEach(j=>{const k= +(tf[i]===0&&tf[j]===0&&es[i]===ef[j]);g+='<path style="stroke:'+(k?'#b94913':'#67899c')+';stroke-width:'+(k?3:2)+'" marker-end="url(#arrow'+k+')" d="M'+(cx[j]+60)+' '+cy[j]+'L'+(cx[i]-61)+' '+cy[i]+'"/>'}));
+ let chart='',rows='',u=680/ef[5];
+ for(let i=0;i<=ef[5];i++){let x=90+i*u;chart+='<path style="stroke:#dce6ea;stroke-width:1" d="M'+x+' 31v201"/>'+label(x,21,i)}
+ names.forEach((n,i)=>{const key=tf[i]===0;g+='<rect x="'+(cx[i]-60)+'" y="'+(cy[i]-24)+'" width="120" height="48" rx="8" '+(key?'style="stroke:#b94913;fill:#ffecdd"':'')+'/>'+label(cx[i],cy[i]+6,n+'　'+w[i]+' 天');
+ chart+=label(49,53+34*i,n)+'<rect style="fill:'+(key?'#bd5019':'#377c98')+';stroke:none" x="'+(90+u*es[i])+'" y="'+(36+34*i)+'" width="'+(u*w[i])+'" height="22" rx="4"/>';
+ rows+='<tr class="'+(key?'c':'')+'">'+[n,pre[i].map(j=>names[j]).join('、')||'—',w[i],es[i],ef[i],ls[i],lf[i],tf[i]].map(x=>'<td>'+x+'</td>').join('')+'</tr>'});
+ $('graph').innerHTML=g;$('gantt').innerHTML=chart;$('rows').innerHTML=rows;
+ $('answer').innerHTML=paths.map(p=>p[0]+' '+p[1]+' 天').join('　·　')+'<br><b>关键路径为 '+crit+'，项目工期为 '+ef[5]+' 天。</b>';
+ $('explain').textContent='正推到 D 时，B、C 分别在时刻 '+ef[1]+'、'+ef[2]+' 完成，D 最早在时刻 '+es[3]+' 开始。逆推到 C 时，D、E 最迟在时刻 '+ls[3]+'、'+ls[4]+' 开始，C 最迟在时刻 '+lf[2]+' 完成。';
+}
+$('b').oninput=$('e').oninput=render;
+$('both').onclick=()=>{$('b').value=5;$('e').value=4;render()};
+$('reset').onclick=()=>{$('b').value=4;$('e').value=4;render()};render();
+</script></html>

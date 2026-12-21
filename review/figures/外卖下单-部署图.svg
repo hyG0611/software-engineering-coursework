@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="542" viewBox="0 0 1320 542">
+<rect width="100%" height="100%" fill="white"/>
+<text x="222" y="52.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="37" font-weight="700">03   部署图</text>
+<text x="858" y="52.0" text-anchor="middle" dominant-baseline="central" fill="#456078" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="400">物理视图　｜　节点内放工件，节点间用实线表示通信</text>
+<polyline points="44,100 1276,100" fill="none" stroke="#bdc7d3" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="43,193 70,166 378,166 351,193" fill="#dfebf6" stroke="#243247" stroke-width="3"/>
+<polygon points="351,193 378,166 378,434 351,461" fill="#c8daec" stroke="#243247" stroke-width="3"/>
+<rect x="43" y="193" width="308" height="268" rx="0" fill="#f4f8fc" stroke="#243247" stroke-width="3"/>
+<text x="197" y="244.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">用户手机</text>
+<rect x="64" y="294" width="266" height="123" rx="0" fill="white" stroke="#1764b1" stroke-width="3"/>
+<text x="197" y="328.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400">«artifact»</text>
+<text x="197" y="375.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">takeaway.apk</text>
+<polygon points="493,193 520,166 828,166 801,193" fill="#dfebf6" stroke="#243247" stroke-width="3"/>
+<polygon points="801,193 828,166 828,434 801,461" fill="#c8daec" stroke="#243247" stroke-width="3"/>
+<rect x="493" y="193" width="308" height="268" rx="0" fill="#f4f8fc" stroke="#243247" stroke-width="3"/>
+<text x="647" y="244.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">应用服务器</text>
+<rect x="514" y="294" width="266" height="123" rx="0" fill="white" stroke="#1764b1" stroke-width="3"/>
+<text x="647" y="328.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400">«artifact»</text>
+<text x="647" y="375.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">ordering.jar</text>
+<polygon points="943,193 970,166 1278,166 1251,193" fill="#dfebf6" stroke="#243247" stroke-width="3"/>
+<polygon points="1251,193 1278,166 1278,434 1251,461" fill="#c8daec" stroke="#243247" stroke-width="3"/>
+<rect x="943" y="193" width="308" height="268" rx="0" fill="#f4f8fc" stroke="#243247" stroke-width="3"/>
+<text x="1097" y="244.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">数据库服务器</text>
+<rect x="964" y="294" width="266" height="123" rx="0" fill="white" stroke="#1764b1" stroke-width="3"/>
+<text x="1097" y="328.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400">«artifact»</text>
+<text x="1097" y="375.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">orders.mdf</text>
+<polyline points="378,330 493,330" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<text x="435" y="299.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700">HTTPS</text>
+<polyline points="828,330 943,330" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<text x="885" y="299.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700">TCP/IP</text>
+</svg>

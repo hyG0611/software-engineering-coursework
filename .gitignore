@@ -1,0 +1,36 @@
+# 本地清单与文档
+*.csv
+*.html
+*.doc
+*.docx
+*.pdf
+*.ppt
+*.pptx
+*.zip
+*.drawio
+*.drawio.png
+*.vsdx
+~$*
+期末复习/
+图片/
+
+# 开发环境与临时文件
+.idea/
+.vscode/
+*.iml
+__pycache__/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 仅保留已检查的离线资料
+!/index.html
+!/review/软件工程与实践-睡前复习.html
+!/review/第一轮收尾讲义.html
+!/review/第一专项-UML综合作图-校园器材借用.pdf
+*.txt
+*.xlsx
+*.log
+.env*
+*.pem
+*.key

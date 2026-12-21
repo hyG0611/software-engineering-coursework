@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1650" viewBox="0 0 1200 1100"><rect width="1200" height="1100" fill="#fff"/>
+<text x="23" y="42" font-family="Microsoft YaHei, sans-serif" text-anchor="start" font-size="30" fill="#142f46" font-weight="700">校园器材借用系统  /  首次提交申请</text>
+<text x="1175" y="40" font-family="Microsoft YaHei, sans-serif" text-anchor="end" font-size="23" fill="#637889" font-weight="600">05   设计顺序图</text>
+<path d="M22 62H1178" stroke="#cbd8e2" stroke-width="2" fill="none"/>
+<path d="M76 159V1064" stroke="#637889" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<path d="M248 148V1064" stroke="#637889" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<path d="M520 148V1064" stroke="#637889" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<path d="M751 148V1064" stroke="#637889" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<path d="M921 640V1064" stroke="#637889" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<path d="M1094 148V1064" stroke="#637889" stroke-width="1.8" fill="none" stroke-dasharray="8 7"/>
+<circle cx="76" cy="84" r="10" stroke="#142f46" stroke-width="2.4" fill="white"/>
+<path d="M76 94v24m-18 -15h36m-18 15l-15 16m15 -16 15 16" stroke="#142f46" stroke-width="2.5" fill="none"/>
+<text x="76" y="157" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="20" fill="#142f46" font-weight="700">学生</text>
+<rect x="167" y="96" width="162" height="52" stroke="#142f46" stroke-width="2" fill="#edf4fa"/>
+<text x="248" y="130" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="23" fill="#142f46" font-weight="700">: 借用界面</text>
+<rect x="428" y="96" width="184" height="52" stroke="#142f46" stroke-width="2" fill="#edf4fa"/>
+<text x="520" y="130" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="23" fill="#142f46" font-weight="700">: 申请控制器</text>
+<rect x="670" y="96" width="162" height="52" stroke="#142f46" stroke-width="2" fill="#edf4fa"/>
+<text x="751" y="130" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="23" fill="#142f46" font-weight="700">: 资格服务</text>
+<rect x="1013" y="96" width="162" height="52" stroke="#142f46" stroke-width="2" fill="#edf4fa"/>
+<text x="1094" y="130" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="23" fill="#142f46" font-weight="700">: 申请仓库</text>
+<rect x="20" y="386" width="1160" height="657" stroke="#142f46" stroke-width="2" fill="none"/>
+<path d="M20 386h84v23l-13 13h-71Z" stroke="#142f46" stroke-width="2" fill="#f3f6fa"/>
+<text x="57" y="412" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="23" fill="#142f46" font-weight="700">alt</text>
+<path d="M20 547H1180" stroke="#637889" stroke-width="2" fill="none" stroke-dasharray="10 6"/>
+<text x="111" y="415" font-family="Microsoft YaHei, sans-serif" text-anchor="start" font-size="20" fill="#a53432" font-weight="700" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">[资格不合格]</text>
+<text x="111" y="581" font-family="Microsoft YaHei, sans-serif" text-anchor="start" font-size="20" fill="#006a5e" font-weight="700" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">[资格合格]</text>
+<rect x="400" y="674" width="625" height="142" stroke="#006a5e" stroke-width="2" fill="none"/>
+<path d="M400 674h84v23l-13 13h-71Z" stroke="#006a5e" stroke-width="2" fill="#f3f6fa"/>
+<text x="437" y="700" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="23" fill="#006a5e" font-weight="700">loop</text>
+<text x="542" y="701" font-family="Microsoft YaHei, sans-serif" text-anchor="start" font-size="21" fill="#006a5e" font-weight="700" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">[对明细列表中的每一项]</text>
+<rect x="241" y="200" width="14" height="312" stroke="#10549b" stroke-width="1.8" fill="#e3efff"/>
+<rect x="513" y="268" width="14" height="187" stroke="#10549b" stroke-width="1.8" fill="#e3efff"/>
+<rect x="744" y="315" width="14" height="48" stroke="#10549b" stroke-width="1.8" fill="#e3efff"/>
+<rect x="241" y="551" width="14" height="459" stroke="#10549b" stroke-width="1.8" fill="#e3efff"/>
+<rect x="513" y="551" width="14" height="406" stroke="#10549b" stroke-width="1.8" fill="#e3efff"/>
+<rect x="914" y="751" width="14" height="45" stroke="#10549b" stroke-width="1.8" fill="#e3efff"/>
+<rect x="1087" y="861" width="14" height="48" stroke="#10549b" stroke-width="1.8" fill="#e3efff"/>
+<path d="M76 200H241" stroke="#142f46" stroke-width="2.2" fill="none"/>
+<path d="M227 193L241 200L227 207Z" stroke="#142f46" stroke-width="2.2" fill="#142f46"/>
+<text x="158.5" y="188" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#142f46" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">确认提交</text>
+<text x="384" y="232" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="20" fill="#142f46" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">提交申请(学生编号,</text>
+<text x="384" y="257" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="20" fill="#142f46" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">教师编号, 明细列表)</text>
+<path d="M255 268H513" stroke="#142f46" stroke-width="2.2" fill="none"/>
+<path d="M499 261L513 268L499 275Z" stroke="#142f46" stroke-width="2.2" fill="#142f46"/>
+<path d="M527 315H744" stroke="#142f46" stroke-width="2.2" fill="none"/>
+<path d="M730 308L744 315L730 322Z" stroke="#142f46" stroke-width="2.2" fill="#142f46"/>
+<text x="635.5" y="303" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#142f46" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">核验资格(学生编号)</text>
+<path d="M744 363H527" stroke="#10549b" stroke-width="2.2" fill="none" stroke-dasharray="9 6"/>
+<path d="M541 356L527 363L541 370" stroke="#10549b" stroke-width="2.2" fill="none"/>
+<text x="635.5" y="351" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#10549b" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">核验结果</text>
+<path d="M513 455H255" stroke="#a53432" stroke-width="2.2" fill="none" stroke-dasharray="9 6"/>
+<path d="M269 448L255 455L269 462" stroke="#a53432" stroke-width="2.2" fill="none"/>
+<text x="384" y="443" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#a53432" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">提交失败(原因)</text>
+<path d="M241 512H76" stroke="#a53432" stroke-width="2.2" fill="none" stroke-dasharray="9 6"/>
+<path d="M90 505L76 512L90 519" stroke="#a53432" stroke-width="2.2" fill="none"/>
+<text x="158.5" y="500" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#a53432" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">显示失败原因</text>
+<rect x="840" y="588" width="162" height="52" stroke="#6240a2" stroke-width="2" fill="#f4efff"/>
+<text x="921" y="622" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="23" fill="#6240a2" font-weight="700">: 借用申请</text>
+<text x="683" y="576" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="22" fill="#6240a2" font-weight="700" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">«create»</text>
+<text x="683" y="602" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="20" fill="#6240a2" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">(学生编号, 教师编号, 待审核)</text>
+<path d="M527 614H840" stroke="#6240a2" stroke-width="2.2" fill="none" stroke-dasharray="9 6"/>
+<path d="M826 607L840 614L826 621" stroke="#6240a2" stroke-width="2.2" fill="none"/>
+<path d="M527 751H914" stroke="#142f46" stroke-width="2.2" fill="none"/>
+<path d="M900 744L914 751L900 758Z" stroke="#142f46" stroke-width="2.2" fill="#142f46"/>
+<text x="720.5" y="739" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#142f46" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">加入明细(品种编号, 数量)</text>
+<path d="M914 796H527" stroke="#10549b" stroke-width="2.2" fill="none" stroke-dasharray="9 6"/>
+<path d="M541 789L527 796L541 803" stroke="#10549b" stroke-width="2.2" fill="none"/>
+<text x="720.5" y="784" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#10549b" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">添加完成</text>
+<path d="M527 861H1087" stroke="#142f46" stroke-width="2.2" fill="none"/>
+<path d="M1073 854L1087 861L1073 868Z" stroke="#142f46" stroke-width="2.2" fill="#142f46"/>
+<text x="807" y="849" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#142f46" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">保存(申请)</text>
+<path d="M1087 909H527" stroke="#10549b" stroke-width="2.2" fill="none" stroke-dasharray="9 6"/>
+<path d="M541 902L527 909L541 916" stroke="#10549b" stroke-width="2.2" fill="none"/>
+<text x="807" y="897" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="21" fill="#10549b" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">申请号</text>
+<path d="M513 957H255" stroke="#006a5e" stroke-width="2.2" fill="none" stroke-dasharray="9 6"/>
+<path d="M269 950L255 957L269 964" stroke="#006a5e" stroke-width="2.2" fill="none"/>
+<text x="384" y="945" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="18" fill="#006a5e" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">提交成功(申请号)</text>
+<path d="M241 1010H76" stroke="#006a5e" stroke-width="2.2" fill="none" stroke-dasharray="9 6"/>
+<path d="M90 1003L76 1010L90 1017" stroke="#006a5e" stroke-width="2.2" fill="none"/>
+<text x="158.5" y="998" font-family="Microsoft YaHei, sans-serif" text-anchor="middle" font-size="18" fill="#006a5e" font-weight="550" stroke="#fff" stroke-width="7" stroke-linejoin="round" paint-order="stroke">显示成功及申请号</text>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="944" viewBox="0 0 1440 944">
+<rect width="100%" height="100%" fill="white"/>
+<text x="720" y="57.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="39" font-weight="700">作业五 · 第 3 题　筛选求和的控制流图</text>
+<polyline points="40,110 1400,110" fill="none" stroke="#bdc7d3" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="865,146 865,900" fill="none" stroke="#bdc7d3" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="405.0,201.0 405.0,252.0" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="399.4586498935022,241.35606092664858 405.0,252.0 410.5413501064978,241.35606092664858" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="369.0,288.0 206,288 206.0,384.0" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="200.4586498935022,373.3560609266486 206.0,384.0 211.5413501064978,373.3560609266486" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="441.0,288.0 663,288 663.0,384.0" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="657.4586498935022,373.3560609266486 663.0,384.0 668.5413501064978,373.3560609266486" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="206.0,456.0 206.0,521.0" fill="none" stroke="#1764b1" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="200.4586498935022,510.3560609266486 206.0,521.0 211.5413501064978,510.3560609266486" fill="none" stroke="#1764b1" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="206.0,593.0 206.0,658.0" fill="none" stroke="#1764b1" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="200.4586498935022,647.3560609266486 206.0,658.0 211.5413501064978,647.3560609266486" fill="none" stroke="#1764b1" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="242.0,420.0 422,420 422,831 242.0,831.0" fill="none" stroke="#b95313" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="252.64393907335142,825.4586498935022 242.0,831.0 252.64393907335142,836.5413501064978" fill="none" stroke="#b95313" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="242.0,557.0 328,557 328,709 231.45584412271572,805.5441558772843" fill="none" stroke="#b95313" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="235.06391938278557,794.0994281427477 231.45584412271572,805.5441558772843 242.90057185725234,801.9360806172144" fill="none" stroke="#b95313" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="206.0,730.0 206.0,795.0" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="200.4586498935022,784.3560609266486 206.0,795.0 211.5413501064978,784.3560609266486" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="170.0,831.0 58,831 58,227 344,227 379.5441558772843,262.5441558772843" fill="none" stroke="#00755e" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="368.0994281427477,258.9360806172145 379.5441558772843,262.5441558772843 375.9360806172145,251.09942814274768" fill="none" stroke="#00755e" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="627.0,420.0 550,420 550.0,521.0" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="544.4586498935022,510.3560609266486 550.0,521.0 555.5413501064978,510.3560609266486" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="699.0,420.0 776,420 776.0,521.0" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="770.4586498935022,510.3560609266486 776.0,521.0 781.5413501064978,510.3560609266486" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="550.0,593.0 550,694 627.0,694.0" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="616.3560609266486,699.5413501064978 627.0,694.0 616.3560609266486,688.4586498935022" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="776.0,593.0 776,694 699.0,694.0" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="709.6439390733514,688.4586498935022 699.0,694.0 709.6439390733514,699.5413501064978" fill="none" stroke="#243247" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="405" cy="165" r="36" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="405" y="165.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">1</text>
+<circle cx="405" cy="288" r="36" fill="#e7f3ff" stroke="#1764b1" stroke-width="3"/>
+<text x="405" y="288.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">2</text>
+<circle cx="206" cy="420" r="36" fill="#e7f3ff" stroke="#1764b1" stroke-width="3"/>
+<text x="206" y="420.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">3a</text>
+<circle cx="206" cy="557" r="36" fill="#e7f3ff" stroke="#1764b1" stroke-width="3"/>
+<text x="206" y="557.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">3b</text>
+<circle cx="206" cy="694" r="36" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="206" y="694.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">4</text>
+<circle cx="206" cy="831" r="36" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="206" y="831.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">5</text>
+<circle cx="663" cy="420" r="36" fill="#e7f3ff" stroke="#1764b1" stroke-width="3"/>
+<text x="663" y="420.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">6</text>
+<circle cx="550" cy="557" r="36" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="550" y="557.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">7</text>
+<circle cx="776" cy="557" r="36" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="776" y="557.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">8</text>
+<circle cx="663" cy="694" r="36" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="663" y="694.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">9</text>
+<text x="305" y="262.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">Y</text>
+<text x="536" y="262.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">N</text>
+<text x="233" y="490.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">Y</text>
+<text x="233" y="624.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">Y</text>
+<text x="328" y="394.0" text-anchor="middle" dominant-baseline="central" fill="#b95313" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">N</text>
+<text x="287" y="530.0" text-anchor="middle" dominant-baseline="central" fill="#b95313" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">N</text>
+<text x="586" y="394.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">Y</text>
+<text x="740" y="394.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">N</text>
+<text x="151" y="194.0" text-anchor="middle" dominant-baseline="central" fill="#00755e" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="700">回到循环判断</text>
+<text x="660" y="806.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700">蓝色结点为判断</text>
+<text x="660" y="858.0" text-anchor="middle" dominant-baseline="central" fill="#b95313" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700">橙色分支跳过累加</text>
+<text x="938" y="187.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">1</text>
+<text x="1001" y="187" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27">sum = 0，i = 0</text>
+<text x="938" y="262.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">2</text>
+<text x="1001" y="262" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27">i &lt; arr.length ?</text>
+<text x="938" y="337.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">3a</text>
+<text x="1001" y="337" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27">arr[i] &gt; minVal ?</text>
+<text x="938" y="412.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">3b</text>
+<text x="1001" y="412" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27">arr[i] &lt; maxVal ?</text>
+<text x="938" y="487.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">4</text>
+<text x="1001" y="487" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27">sum += arr[i]</text>
+<text x="938" y="562.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">5</text>
+<text x="1001" y="562" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27">i++</text>
+<text x="938" y="637.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">6</text>
+<text x="1001" y="637" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27">sum &gt; targetSum ?</text>
+<text x="938" y="712.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">7</text>
+<text x="1001" y="712" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27">输出「超过目标」及总和</text>
+<text x="938" y="787.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">8</text>
+<text x="1001" y="787" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27">输出「未超过目标」及总和</text>
+<text x="938" y="862.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">9</text>
+<text x="1001" y="862" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27">返回 sum</text>
+</svg>

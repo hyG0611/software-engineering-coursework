@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1340" viewBox="0 0 1260 1340"><rect width="1260" height="1340" fill="white"/>
+<text x="30" y="49" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="32" fill="#162f46">校园器材借用系统  /  审核与发放</text>
+<text x="1230" y="47" text-anchor="end" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="21" fill="#516b81">蓝色为退回重审，绿色为并行与同步</text>
+<rect x="26" y="78" width="1208" height="1224" rx="0" fill="#fbfcfe" stroke="none" stroke-width="2"/>
+<rect x="26" y="78" width="1208" height="62" rx="0" fill="#162f46" stroke="none" stroke-width="2"/>
+<text x="177" y="119" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="27" fill="white">指导教师</text>
+<text x="479" y="119" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="27" fill="white">学生</text>
+<path d="M328 140V1302" stroke="#aabeca" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="781" y="119" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="27" fill="white">借用系统</text>
+<path d="M630 140V1302" stroke="#aabeca" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1083" y="119" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="27" fill="white">器材管理员</text>
+<path d="M932 140V1302" stroke="#aabeca" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="26" y="78" width="1208" height="1224" rx="0" fill="none" stroke="#162f46" stroke-width="2"/>
+<circle cx="177" cy="171" r="11" fill="#162f46" stroke="none" stroke-width="3"/>
+<path d="M177 182L177 209" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M184 196L177 209L170 196" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 209l39 26l-39 26l-39 -26Z" stroke="#185e9c" fill="white" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="232" y="182" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="18" fill="#516b81">首次审核</text>
+<path d="M177 261L177 291" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M184 278L177 291L170 278" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="65" y="291" width="224" height="58" rx="17" fill="#fff" stroke="#162f46" stroke-width="2.5"/>
+<text x="177" y="329" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#162f46">审核申请</text>
+<path d="M177 349L177 395" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M184 382L177 395L170 382" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 395l39 26l-39 26l-39 -26Z" stroke="#162f46" fill="white" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M177 447L177 501" stroke="#185e9c" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M184 488L177 501L170 488" stroke="#185e9c" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="243" y="480" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="22" fill="#185e9c">[不通过]</text>
+<rect x="68" y="501" width="218" height="58" rx="17" fill="#ebf4ff" stroke="#185e9c" stroke-width="2.5"/>
+<text x="177" y="539" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#185e9c">填写退回意见</text>
+<path d="M286 530L358 530" stroke="#185e9c" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M345 537L358 530L345 523" stroke="#185e9c" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="358" y="501" width="242" height="58" rx="17" fill="#ebf4ff" stroke="#185e9c" stroke-width="2.5"/>
+<text x="479" y="539" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#185e9c">修改申请并重新提交</text>
+<path d="M600 530L660 530" stroke="#185e9c" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M647 537L660 530L647 523" stroke="#185e9c" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="660" y="501" width="242" height="58" rx="17" fill="#ebf4ff" stroke="#185e9c" stroke-width="2.5"/>
+<text x="781" y="539" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#185e9c">再次核验借用资格</text>
+<path d="M781 501L781 235L216 235" stroke="#185e9c" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M229 228L216 235L229 242" stroke="#185e9c" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500" y="216" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="21" fill="#185e9c">重新核验通过后，回到同一审核入口</text>
+<path d="M138 421L47 421L47 642L651 642" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M638 649L651 642L638 635" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="103" y="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="22" fill="#162f46">[通过]</text>
+<rect x="651" y="613" width="260" height="58" rx="17" fill="#fff" stroke="#162f46" stroke-width="2.5"/>
+<text x="781" y="651" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#162f46">通知器材管理员</text>
+<path d="M781 671L781 713" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M788 700L781 713L774 700" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="713" y="713" width="442" height="11" rx="0" fill="#162f46" stroke="none" stroke-width="2"/>
+<text x="680" y="726" text-anchor="end" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="22" fill="#006b5a">分叉</text>
+<path d="M781 724L781 815" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M788 802L781 815L774 802" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="664" y="815" width="234" height="58" rx="17" fill="#e5f6f0" stroke="#006b5a" stroke-width="2.5"/>
+<text x="781" y="853" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#006b5a">生成取件码</text>
+<path d="M1083 724L1083 757" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1090 744L1083 757L1076 744" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="960" y="757" width="246" height="58" rx="17" fill="#e5f6f0" stroke="#006b5a" stroke-width="2.5"/>
+<text x="1083" y="795" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#006b5a">准备器材</text>
+<path d="M1083 815L1083 873" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1090 860L1083 873L1076 860" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="960" y="873" width="246" height="58" rx="17" fill="#e5f6f0" stroke="#006b5a" stroke-width="2.5"/>
+<text x="1083" y="911" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#006b5a">在系统中确认备货</text>
+<path d="M781 873L781 963" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M788 950L781 963L774 950" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1083 931L1083 963" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1090 950L1083 963L1076 950" stroke="#006b5a" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="713" y="963" width="442" height="11" rx="0" fill="#162f46" stroke="none" stroke-width="2"/>
+<text x="680" y="977" text-anchor="end" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="22" fill="#006b5a">汇合</text>
+<path d="M781 974L781 1012" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M788 999L781 1012L774 999" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="647" y="1012" width="268" height="58" rx="17" fill="#fff" stroke="#162f46" stroke-width="2.5"/>
+<text x="781" y="1050" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#162f46">发送领取通知及取件码</text>
+<path d="M647 1041L479 1041L479 1101" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M486 1088L479 1101L472 1088" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="362" y="1101" width="234" height="58" rx="17" fill="#fff" stroke="#162f46" stroke-width="2.5"/>
+<text x="479" y="1139" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#162f46">到场出示取件码</text>
+<path d="M596 1130L966 1130" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M953 1137L966 1130L953 1123" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="966" y="1101" width="234" height="58" rx="17" fill="#fff" stroke="#162f46" stroke-width="2.5"/>
+<text x="1083" y="1139" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#162f46">核对取件码</text>
+<path d="M1083 1159L1083 1189" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1090 1176L1083 1189L1076 1176" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="966" y="1189" width="234" height="58" rx="17" fill="#fff" stroke="#162f46" stroke-width="2.5"/>
+<text x="1083" y="1227" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="24" fill="#162f46">登记发放</text>
+<path d="M1083 1247L1083 1262" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1090 1249L1083 1262L1076 1249" stroke="#162f46" fill="none" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="1083" cy="1277" r="14" fill="white" stroke="#162f46" stroke-width="3"/>
+<circle cx="1083" cy="1277" r="8.4" fill="#162f46" stroke="none" stroke-width="3"/>
+<text x="46" y="850" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-weight="400" font-size="22" fill="#006b5a">并行的两项工作都完成后，</text>
+<text x="46" y="886" text-anchor="start" font-family="Microsoft YaHei, sans-serif" font-weight="700" font-size="22" fill="#006b5a">系统才可以发送领取通知。</text>
+</svg>

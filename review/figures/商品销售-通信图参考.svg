@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="950" viewBox="0 0 1440 950">
+<rect width="100%" height="100%" fill="white"/>
+<text x="720" y="55.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="42" font-weight="700">商品销售 · UML 通信图</text>
+<text x="720" y="116.0" text-anchor="middle" dominant-baseline="central" fill="#465973" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="400">沿编号读消息，同一对对象共用一条连接线</text>
+<polyline points="42,162 1398,162" fill="none" stroke="#bdc7d3" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="85,490 457,490" fill="none" stroke="#53647a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="735,444 735,327 1200,327" fill="none" stroke="#53647a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="735,536 735,732 1200,732" fill="none" stroke="#53647a" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="636,536 636,765 504,765 504,536" fill="none" stroke="#53647a" stroke-width="3" stroke-linejoin="round"/>
+<rect x="457" y="444" width="346" height="92" rx="0" fill="#eaf2ff" stroke="#1764b1" stroke-width="3"/>
+<text x="630" y="490.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">ui : 商品销售界面</text>
+<rect x="1200" y="281" width="200" height="92" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="1300" y="327.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">p : 商品</text>
+<rect x="1200" y="686" width="200" height="92" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="1300" y="732.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">s : 销售</text>
+<circle cx="85" cy="427" r="19" fill="white" stroke="#243247" stroke-width="3"/>
+<polyline points="85,446 85,500" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="50,464 120,464" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="52,537 85,500 118,537" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<text x="85" y="572.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">收银员</text>
+<polyline points="131,408 193,408" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="177,400 193,408 177,416" fill="#243247" stroke="#243247" stroke-width="2"/>
+<text x="211" y="408" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">1: 商品销售(商品编号)</text>
+<polyline points="193.0,535.0 180.39333333333335,535.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="172.33333333333334,535.0 159.72666666666666,535.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="151.66666666666666,535.0 139.06,535.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="146,527 131,535 146,543" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<text x="211" y="535" dominant-baseline="central" fill="#00755e" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">显示处理结果</text>
+<polyline points="765,238 827,238" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="811,230 827,238 811,246" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<text x="845" y="238" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">1.1: create(商品编号)</text>
+<polyline points="765,292 827,292" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="811,284 827,292 811,300" fill="#243247" stroke="#243247" stroke-width="2"/>
+<text x="845" y="292" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">1.2: 获取商品信息()</text>
+<polyline points="827.0,372.0 814.3933333333333,372.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="806.3333333333334,372.0 793.7266666666667,372.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="785.6666666666666,372.0 773.06,372.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="780,364 765,372 780,380" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<text x="845" y="372" dominant-baseline="central" fill="#00755e" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">商品信息</text>
+<polyline points="765,644 827,644" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="811,636 827,644 811,652" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<text x="845" y="644" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">1.4: create()</text>
+<polyline points="765,698 827,698" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="811,690 827,698 811,706" fill="#243247" stroke="#243247" stroke-width="2"/>
+<text x="845" y="698" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">1.5: 添加商品销售信息()</text>
+<polyline points="827.0,777.0 814.3933333333333,777.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="806.3333333333334,777.0 793.7266666666667,777.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="785.6666666666666,777.0 773.06,777.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="780,769 765,777 780,785" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<text x="845" y="777" dominant-baseline="central" fill="#00755e" font-family="Microsoft YaHei, sans-serif" font-size="27" font-weight="700">添加结果</text>
+<text x="150" y="655" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">1.3: 计价处理()</text>
+<polyline points="469,680 469,631" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="460,645 469,629 478,645" fill="#243247" stroke="#243247" stroke-width="2"/>
+<text x="150" y="730" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">1.6: 打印购物清单()</text>
+<polyline points="469,755 469,706" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="460,720 469,704 478,720" fill="#243247" stroke="#243247" stroke-width="2"/>
+<text x="569" y="655.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="26" font-weight="700">自调用</text>
+<polyline points="42,841 1398,841" fill="none" stroke="#bdc7d3" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="100,895 162,895" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="146,887 162,895 146,903" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<text x="180" y="895" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">创建对象</text>
+<polyline points="565,895 627,895" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="611,887 627,895 611,903" fill="#243247" stroke="#243247" stroke-width="2"/>
+<text x="645" y="895" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">调用操作</text>
+<polyline points="1057.0,895.0 1044.3933333333334,895.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1036.3333333333333,895.0 1023.7266666666667,895.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1015.6666666666666,895.0 1003.06,895.0" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1010,887 995,895 1010,903" fill="none" stroke="#00755e" stroke-width="3" stroke-linejoin="round"/>
+<text x="1075" y="895" dominant-baseline="central" fill="#00755e" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">返回结果</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1130" viewBox="0 0 1280 1130">
+<rect width="100%" height="100%" fill="white"/>
+<text x="640" y="52.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="39" font-weight="700">外卖订单系统 · UML 类图</text>
+<text x="640" y="109.0" text-anchor="middle" dominant-baseline="central" fill="#455873" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="400">深色保留原图中画对的关系，蓝色标出改动和补充</text>
+<polyline points="48,152 1232,152" fill="none" stroke="#bdc7d3" stroke-width="2" stroke-linejoin="round"/>
+<rect x="199" y="192" width="302" height="100" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="350" y="242.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700">用户</text>
+<rect x="786" y="185" width="312" height="114" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="942" y="215.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="700">«interface»</text>
+<text x="942" y="265.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">支付接口</text>
+<rect x="126" y="408" width="206" height="80" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="229" y="448.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700">普通用户</text>
+<polyline points="229,324 229,408" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="229,292 212,324 246,324" fill="white" stroke="#243247" stroke-width="3"/>
+<rect x="368" y="408" width="206" height="80" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="471" y="448.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700">会员用户</text>
+<polyline points="471,324 471,408" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="471,292 454,324 488,324" fill="white" stroke="#243247" stroke-width="3"/>
+<rect x="718" y="408" width="206" height="80" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="821" y="448.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700">微信支付</text>
+<polyline points="821.0,408.0 821.0,392.34333333333336" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="821.0,382.3333333333333 821.0,366.6766666666667" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="821.0,356.6666666666667 821.0,341.01" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="821,299 804,331 838,331" fill="white" stroke="#243247" stroke-width="3"/>
+<rect x="960" y="408" width="206" height="80" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="1063" y="448.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700">支付宝支付</text>
+<polyline points="1063.0,408.0 1063.0,392.34333333333336" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1063.0,382.3333333333333 1063.0,366.6766666666667" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1063.0,356.6666666666667 1063.0,341.01" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="1063,299 1046,331 1080,331" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="350" y="351.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">泛化</text>
+<text x="942" y="351.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">实现</text>
+<polyline points="199,242 62,242 62,636 137,636" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<text x="163" y="211.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">1</text>
+<text x="103" y="675.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">0..*</text>
+<text x="102" y="540.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">创建</text>
+<rect x="137" y="555" width="426" height="278" rx="0" fill="#f2f7ff" stroke="#1764b1" stroke-width="3"/>
+<text x="350" y="584.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="31" font-weight="700">订单</text>
+<polyline points="137,615 563,615" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="137,723 563,723" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<text x="164" y="644" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="26">- orderId: String</text>
+<text x="164" y="692" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="26">- price: double</text>
+<text x="164" y="751" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="26">+ calculateTotal(): double</text>
+<text x="164" y="799" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="26">+ cancel(): void</text>
+<rect x="791" y="589" width="302" height="94" rx="0" fill="#edf5ff" stroke="#1764b1" stroke-width="3"/>
+<text x="942" y="636.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700">订单服务</text>
+<polyline points="1093.0,636.0 1107.762,636.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1117.2,636.0 1131.962,636.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1141.4,636.0 1156.162,636.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1165.6,636.0 1180.362,636.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1189.8,636.0 1204.562,636.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,636.0 1214.0,621.8623529411765" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,612.8235294117648 1214.0,598.6858823529412" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,589.6470588235294 1214.0,575.5094117647059" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,566.4705882352941 1214.0,552.3329411764706" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,543.2941176470588 1214.0,529.1564705882353" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,520.1176470588235 1214.0,505.98" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,496.94117647058823 1214.0,482.80352941176466" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,473.7647058823529 1214.0,459.6270588235294" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,450.5882352941177 1214.0,436.45058823529416" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,427.4117647058823 1214.0,413.2741176470588" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,404.2352941176471 1214.0,390.09764705882355" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,381.05882352941177 1214.0,366.92117647058825" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,357.88235294117646 1214.0,343.74470588235295" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,334.70588235294116 1214.0,320.56823529411764" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,311.52941176470586 1214.0,297.39176470588234" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,288.3529411764706 1214.0,274.21529411764703" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,265.1764705882353 1214.0,251.03882352941173" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1214.0,242.0 1199.848,242.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1190.8,242.0 1176.648,242.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1167.6,242.0 1153.448,242.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1144.4,242.0 1130.248,242.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1121.2,242.0 1107.048,242.0" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1121,228 1098,242 1121,256" fill="none" stroke="#1764b1" stroke-width="4" stroke-linejoin="round"/>
+<text x="1148" y="542.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">使用</text>
+<text x="942" y="735.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="25" font-weight="700">“订单服务”负责调用支付接口</text>
+<text x="942" y="781.0" text-anchor="middle" dominant-baseline="central" fill="#455873" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400">虚线从服务出发，普通箭头指向接口</text>
+<rect x="199" y="979" width="302" height="88" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="350" y="1023.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700">订单明细</text>
+<rect x="791" y="979" width="302" height="88" rx="0" fill="white" stroke="#243247" stroke-width="3"/>
+<text x="942" y="1023.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="29" font-weight="700">商品</text>
+<polygon points="350,833 368,858 350,883 332,858" fill="#243247" stroke="#243247" stroke-width="2"/>
+<polyline points="350,883 350,979" fill="none" stroke="#243247" stroke-width="3" stroke-linejoin="round"/>
+<text x="399" y="863.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">1</text>
+<text x="410" y="948.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">1..*</text>
+<polyline points="501,1023 791,1023" fill="none" stroke="#1764b1" stroke-width="3" stroke-linejoin="round"/>
+<text x="554" y="991.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">0..*</text>
+<text x="758" y="991.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="700">1</text>
+<text x="646" y="1054.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">对应</text>
+</svg>

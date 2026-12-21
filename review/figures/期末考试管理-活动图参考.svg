@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1980" viewBox="0 0 1440 1980">
+<rect width="100%" height="100%" fill="white"/>
+<text x="720" y="48.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="36" font-weight="700">期末考试管理 · UML 活动图</text>
+<text x="720" y="94.0" text-anchor="middle" dominant-baseline="central" fill="#526176" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400">分叉与汇合用粗横条；审核返工先合并，再重新审核</text>
+<rect x="80" y="125" width="1280" height="1805" rx="0" fill="white" stroke="#bdc7d3" stroke-width="2"/>
+<rect x="80" y="125" width="1280" height="55" rx="0" fill="#eef3f8" stroke="#bdc7d3" stroke-width="2"/>
+<polyline points="400,125 400,1930" fill="none" stroke="#bdc7d3" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="720,125 720,1930" fill="none" stroke="#bdc7d3" stroke-width="1" stroke-linejoin="round"/>
+<polyline points="1040,125 1040,1930" fill="none" stroke="#bdc7d3" stroke-width="1" stroke-linejoin="round"/>
+<text x="240" y="152.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">教务处</text>
+<text x="560" y="152.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">学院</text>
+<text x="880" y="152.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">任课教师</text>
+<text x="1200" y="152.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="700">系主任</text>
+<circle cx="240" cy="210" r="10" fill="#243247" stroke="#243247" stroke-width="2"/>
+<polyline points="240,220 240,245" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="234.4586498935022,234.35606092664858 240,245 245.5413501064978,234.35606092664858" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="240,305 240,355" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="234.4586498935022,344.3560609266486 240,355 245.5413501064978,344.3560609266486" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="360,385 440,385" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="429.3560609266486,390.5413501064978 440,385 429.3560609266486,379.4586498935022" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="560,415 560,465" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="554.4586498935022,454.3560609266486 560,465 565.5413501064978,454.3560609266486" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<rect x="455" y="465" width="210" height="10" rx="0" fill="#1764b1" stroke="#1764b1" stroke-width="1"/>
+<polyline points="480,475 480,495 415,495 415,650 440,650" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="429.3560609266486,655.5413501064978 440,650 429.3560609266486,644.4586498935022" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="640,475 640,520" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="634.4586498935022,509.3560609266486 640,520 645.5413501064978,509.3560609266486" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="680,550 760,550" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="749.3560609266486,555.5413501064978 760,550 749.3560609266486,544.4586498935022" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="880,580 880,666" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="874.4586498935022,655.3560609266486 880,666 885.5413501064978,655.3560609266486" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="880,666 904,690 880,714 856,690" fill="white" stroke="#b95313" stroke-width="3"/>
+<polyline points="904,690 1080,690" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1069.3560609266485,695.5413501064978 1080,690 1069.3560609266485,684.4586498935022" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1200,720 1200,835" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1194.4586498935023,824.3560609266486 1200,835 1205.5413501064977,824.3560609266486" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="1200,835 1245,880 1200,925 1155,880" fill="white" stroke="#243247" stroke-width="2"/>
+<polyline points="1155,880 1000,880" fill="none" stroke="#b95313" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="1010.6439390733514,874.4586498935022 1000,880 1010.6439390733514,885.5413501064978" fill="none" stroke="#b95313" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="880,850 880,714" fill="none" stroke="#b95313" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="885.5413501064978,724.6439390733514 880,714 874.4586498935022,724.6439390733514" fill="none" stroke="#b95313" stroke-width="3" stroke-linejoin="round"/>
+<text x="1074" y="847.0" text-anchor="middle" dominant-baseline="central" fill="#b95313" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400">[不通过]</text>
+<text x="1248" y="978.0" text-anchor="middle" dominant-baseline="central" fill="#287344" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="400">[通过]</text>
+<polyline points="1200,925 1200,1040 425,1040" fill="none" stroke="#287344" stroke-width="2" stroke-linejoin="round"/>
+<path d="M425 1040 Q415 1020 405 1040" fill="none" stroke="#287344" stroke-width="2"/>
+<polyline points="405,1040 240,1040 240,1100" fill="none" stroke="#287344" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="234.4586498935022,1089.3560609266485 240,1100 245.5413501064978,1089.3560609266485" fill="none" stroke="#287344" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="240,1160 240,1240 440,1240" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="429.3560609266486,1245.5413501064977 440,1240 429.3560609266486,1234.4586498935023" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="560,680 560,710 415,710 415,1320 480,1320 480,1365" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="474.4586498935022,1354.3560609266485 480,1365 485.5413501064978,1354.3560609266485" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="560,1270 560,1365" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="554.4586498935022,1354.3560609266485 560,1365 565.5413501064978,1354.3560609266485" fill="none" stroke="#1764b1" stroke-width="2" stroke-linejoin="round"/>
+<rect x="455" y="1365" width="210" height="10" rx="0" fill="#1764b1" stroke="#1764b1" stroke-width="1"/>
+<polyline points="560,1375 560,1440" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="554.4586498935022,1429.3560609266485 560,1440 565.5413501064978,1429.3560609266485" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="560,1500 560,1570 760,1570" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="749.3560609266486,1575.5413501064977 760,1570 749.3560609266486,1564.4586498935023" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="880,1600 880,1670 1080,1670" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1069.3560609266485,1675.5413501064977 1080,1670 1069.3560609266485,1664.4586498935023" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1200,1700 1200,1760" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1194.4586498935023,1749.3560609266485 1200,1760 1205.5413501064977,1749.3560609266485" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1200,1820 1200,1871" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="1194.4586498935023,1860.3560609266485 1200,1871 1205.5413501064977,1860.3560609266485" fill="none" stroke="#243247" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="1200" cy="1885" r="14" fill="white" stroke="#243247" stroke-width="2"/>
+<circle cx="1200" cy="1885" r="8" fill="#243247" stroke="#243247" stroke-width="1"/>
+<rect x="120" y="245" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="240" y="275.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">安排考试时间、地点</text>
+<rect x="120" y="355" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="240" y="385.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">发布考试通知</text>
+<rect x="440" y="355" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="560" y="385.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">接到考试通知</text>
+<rect x="440" y="520" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="560" y="550.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">通知任课教师出题</text>
+<rect x="440" y="620" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="560" y="650.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">安排监考</text>
+<rect x="760" y="520" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="880" y="550.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">出试卷和答案</text>
+<rect x="1080" y="660" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="1200" y="690.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">审核试卷和答案</text>
+<rect x="760" y="850" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="880" y="880.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">修改试卷</text>
+<rect x="120" y="1100" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="240" y="1130.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">制卷</text>
+<rect x="440" y="1210" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="560" y="1240.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">领取试卷</text>
+<rect x="440" y="1440" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="560" y="1470.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">组织考试</text>
+<rect x="760" y="1540" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="880" y="1570.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">阅卷并评定成绩</text>
+<rect x="1080" y="1640" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="1200" y="1670.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">复核试卷</text>
+<rect x="1080" y="1760" width="240" height="60" rx="14" fill="white" stroke="#243247" stroke-width="2"/>
+<text x="1200" y="1790.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="24" font-weight="400">归档试卷</text>
+<text x="1200" y="880.0" text-anchor="middle" dominant-baseline="central" fill="#243247" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400">通过？</text>
+<text x="814" y="468.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="700">① 分叉：开启两条路径</text>
+<text x="1080" y="620.0" text-anchor="middle" dominant-baseline="central" fill="#b95313" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="700">③ 合并首次与返工路径</text>
+<text x="964" y="1370.0" text-anchor="middle" dominant-baseline="central" fill="#1764b1" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="700">② 汇合：两路都完成后才能考试</text>
+<text x="720" y="1954.0" text-anchor="middle" dominant-baseline="central" fill="#526176" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="400">蓝色：并发与同步　　橙色：审核返工　　绿色：审核通过</text>
+</svg>
