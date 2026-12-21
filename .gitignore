@@ -37,3 +37,8 @@ desktop.ini
 
 # 按章节整理的课程课件
 !/lectures/*.pdf
+
+# 已核验的期末复习网页和课程提纲
+!/review/finals/index.html
+!/review/finals/提纲-A.pdf
+!/review/finals/提纲-B.pdf
